@@ -17,5 +17,6 @@ public class loan {
         } else {
             System.out.println("Approved Manual Review");
         }
+        sc.close();
     }
 }
