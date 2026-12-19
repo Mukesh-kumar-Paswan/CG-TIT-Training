@@ -16,14 +16,11 @@ public class Zone {
 
         if (zone == 'N') {
             rate = 12;
-        }
-        else if (zone == 'S') {
+        } else if (zone == 'S') {
             rate = 15;
-        }
-        else if (zone == 'E') {
+        } else if (zone == 'E') {
             rate = 18;
-        }
-        else if (zone == 'W') {
+        } else if (zone == 'W') {
             rate = 14;
         }
 
@@ -47,10 +44,10 @@ public class Zone {
             total = total * 1.25;
         }
 
-        System.out.println("Zone Base Charge : Rs " + base);
-        System.out.println("Heavy Fee (10%)   : Rs " + heavy);
-        System.out.println("Hazard Escort Fee : Rs " + hazard);
-        System.out.println("Priority Total    : Rs " + total);
+        System.out.println("Base Charge " + base);
+        System.out.println("Heavy Fee " + heavy);
+        System.out.println("Hazard " + hazard);
+        System.out.println("Priority " + total);
 
         sc.close();
     }

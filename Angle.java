@@ -2,26 +2,25 @@ import java.util.Scanner;
 
 public class Angle {
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
 
-        int h = sc.nextInt();
-        int m = sc.nextInt();
+        double h = sc.nextDouble();
+        double m = sc.nextDouble();
 
-        double a = (h % 12) * 30 + m * 0.5;
-        double b = m * 6;
+        double hours = (h % 12) * 30 + m * 0.5;
+        double minute = m * 6;
 
-        double c = a - b;
+        double smallAngle = hours - minute;
 
-        if (c < 0) {
-            c = -c;
+        if (smallAngle < 0) {
+            smallAngle = -1 * smallAngle;
         }
 
-        if (c > 180) {
-            c = 360 - c;
+        if (smallAngle > 180) {
+            smallAngle = 360 - smallAngle;
         }
 
-        System.out.println(c);
+        System.out.println(smallAngle);
 
         sc.close();
     }
