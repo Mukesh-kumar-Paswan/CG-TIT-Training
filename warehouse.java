@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class warehouse {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int x1 = sc.nextInt();
+        int y1 = sc.nextInt();
+        int x2 = sc.nextInt();
+        int y2 = sc.nextInt();
+
+        int x3 = sc.nextInt();
+        int y3 = sc.nextInt();
+        int x4 = sc.nextInt();
+        int y4 = sc.nextInt();
+
+        int overlapWidth = Math.min(x2, x4) - Math.max(x1, x3);
+        int overlapHeight = Math.min(y2, y4) - Math.max(y1, y3);
+
+        if (overlapWidth > 0 && overlapHeight > 0) {
+            System.out.println("Overlap over area : " + overlapHeight * overlapWidth);
+        } else {
+            System.out.println("They dont overlap");
+        }
+
+        sc.close();
+    }
+}

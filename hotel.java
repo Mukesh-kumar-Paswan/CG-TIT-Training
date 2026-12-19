@@ -7,9 +7,9 @@ public class hotel {
         int rates = 0;
         char base = sc.next().charAt(0);
         int days = sc.nextInt();
-        boolean peakSeason = sc.nextBoolean();
-        boolean weekends = sc.nextBoolean();
-        boolean breakfast = sc.nextBoolean();
+        boolean peakSeason = sc.next().equalsIgnoreCase("Yes");
+        boolean weekends = sc.next().equalsIgnoreCase("Yes");
+        boolean breakfast = sc.next().equalsIgnoreCase("Yes");
 
         if(base == 'S') {
             rates = 2500;
